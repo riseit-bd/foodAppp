@@ -1,0 +1,14 @@
+# Flutter
+food_app/.flutter-plugins
+food_app/.flutter-plugins-dependencies
+food_app/.packages
+food_app/.pub-cache/
+food_app/.pub/
+food_app/build/
+food_app/ios/
+food_app/android/
+food_app/web/
+food_app/windows/
+food_app/linux/
+food_app/macos/
+food_app/assets/
